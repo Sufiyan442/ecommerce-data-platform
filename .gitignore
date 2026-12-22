@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+logs/
+data/raw/*.csv
+data/processed/*.csv
+airflow/logs/
+*.log
+/airflow/
